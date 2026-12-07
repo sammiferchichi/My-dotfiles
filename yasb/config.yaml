@@ -56,6 +56,7 @@ bars:
       right:
       - audio_visualizer
       - media
+      - volume
       - lines
       - weather
       - lines
@@ -112,18 +113,21 @@ widgets:
   volume:
     type: yasb.volume.VolumeWidget
     options:
-      label: <span>{icon}</span>
-      label_alt: <span>{icon}</span>{level}
+      label: <span>{icon}</span>{level}
+      label_alt: <span>{icon}</span>
       tooltip: true
+      scroll_step: 5
+      invert_wheel: false
       icons:
-        muted: "\uE74F"
-        '10': "\uE992"
-        '30': "\uE993"
-        '60': "\uE994"
-        '100': "\uE995"
+        muted: "\uF4C0"
+        '10': "\uF4C0"
+        '30': "\uF4C0"
+        '60': "\uF4C0"
+        '100': "\uF4C0"
       callbacks:
-        on_left: toggle_volume_menu
-        on_right: toggle_mute
+        on_left: toggle_mute
+        on_right: toggle_volume_menu
+        on_middle: toggle_label
       audio_menu:
         blur: true
         round_corners: true
@@ -552,18 +556,14 @@ widgets:
   nightlight:
     type: yasb.custom.CustomWidget
     options:
-      label: "{data}"
-      label_alt: "{data}"
+      label: "\uF186"
+      label_alt: "\uF186"
       class_name: nightlight-widget
       tooltip: true
       tooltip_label: Night Light - click to toggle
       exec_options:
-        run_cmd: 'C:\Users\appp1\.config\yasb\scripts\nightlight.exe status'
-        run_interval: 2000
-        return_format: string
-        hide_empty: false
+        run_interval: 0
         use_shell: false
-        encoding: utf-8
       callbacks:
         on_left: 'exec C:\Users\appp1\.config\yasb\scripts\nightlight.exe toggle'
         on_right: 'exec explorer.exe ms-settings:nightlight'

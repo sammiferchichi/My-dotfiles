@@ -3297,3 +3297,1060 @@ Current thread 0x00005688 (most recent call first):
   File "main.py", line 137 in <module>
   File "D:\a\yasb\yasb\venv\Lib\site-packages\freeze_core\initscripts\console.py", line 43 in run
   File "src/freeze_core/initscripts/__startup__.py", line 147 in run
+2026-12-04 17:19:48,533 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 17:19:48.533773
+2026-12-04 17:29:48,521 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 17:29:48.520990
+2026-12-04 17:39:48,600 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 17:39:48.600169
+2026-12-04 17:43:30,794 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-04 17:45:54,979 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-04 17:49:48,539 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 17:49:48.538802
+2026-12-04 17:59:48,572 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 17:59:48.572630
+2026-12-04 18:00:26,460 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-04 18:03:22,333 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-04 18:09:48,643 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 18:09:48.643013
+2026-12-04 18:19:03,338 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-04 18:19:48,582 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 18:19:48.582514
+2026-12-04 18:22:10,417 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-04 18:29:48,991 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 18:29:48.991840
+2026-12-04 18:39:49,295 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 18:39:49.295118
+2026-12-04 18:49:49,118 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 18:49:49.118313
+2026-12-04 18:59:48,796 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 18:59:48.796392
+2026-12-04 19:09:48,998 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 19:09:48.998794
+2026-12-04 19:19:48,606 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 19:19:48.606321
+2026-12-04 19:29:49,940 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 19:29:49.940850
+2026-12-04 19:39:48,939 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 19:39:48.938955
+2026-12-04 19:49:48,762 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 19:49:48.762525
+2026-12-04 19:59:48,989 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 19:59:48.989391
+2026-12-04 20:09:48,940 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 20:09:48.940786
+2026-12-04 20:19:51,021 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 20:19:51.021089
+2026-12-04 20:29:49,112 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 20:29:49.112673
+2026-12-04 20:39:49,155 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 20:39:49.155016
+2026-12-04 20:49:51,135 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 20:49:51.135475
+2026-12-04 20:59:49,064 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 20:59:49.064758
+2026-12-04 21:03:53,021 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-04 21:03:53,130 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-04 21:03:53,147 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-04 21:03:54,978 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-04 21:03:54,982 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-04 21:03:54,984 [INFO] [Dummy-10] [root/windows_notification.py:122]: Notification service stopped
+2026-12-04 21:03:54,991 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-04 21:03:55,020 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-04 21:03:55,044 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:151]: BluetoothManager stopped...
+2026-12-04 21:03:55,732 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-04 21:03:55,733 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-04 21:03:55,733 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-04 21:03:57,807 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-04 21:03:58,368 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:137]: BluetoothManager started...
+2026-12-04 21:03:58,839 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-04 21:03:58,898 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-04 21:03:59,276 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 7568)
+2026-12-04 21:03:59,296 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-04 21:04:01,735 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-04 21:04:01,747 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-04 21:04:01,748 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-04 21:04:01,750 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\appp1\.config\yasb
+2026-12-04 21:04:01,750 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-04 21:04:01,765 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-04 21:04:01,767 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-04 21:04:01,782 [INFO] [Dummy-10] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-04 21:04:03,085 [INFO] [CLIPipeServer] [cli_server/server.py:219]: CLI server received command: reload
+2026-12-04 21:04:03,086 [INFO] [CLIPipeServer] [root/controller.py:22]: Reloading Application from CLI...
+2026-12-04 21:04:03,198 [INFO] [CLIPipeServer] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-04 21:04:03,695 [INFO] [Thread-13 (_restart_pipe_server)] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-04 21:04:03,696 [INFO] [Thread-14 (_run_server)] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-04 21:04:03,696 [INFO] [Thread-13 (_restart_pipe_server)] [cli_server/server.py:68]: Log pipe server started
+2026-12-04 21:04:03,798 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-04 21:04:03,803 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-04 21:04:03,804 [INFO] [Dummy-10] [root/windows_notification.py:122]: Notification service stopped
+2026-12-04 21:04:03,810 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-04 21:04:03,824 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-04 21:04:03,848 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:151]: BluetoothManager stopped...
+2026-12-04 21:04:04,244 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-04 21:04:04,245 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-04 21:04:04,245 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-04 21:04:04,853 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-04 21:04:04,944 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:137]: BluetoothManager started...
+2026-12-04 21:04:05,009 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-04 21:04:05,019 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-04 21:04:05,053 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 7568)
+2026-12-04 21:04:05,062 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-04 21:04:05,713 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-04 21:04:05,723 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-04 21:04:05,723 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-04 21:04:05,728 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\appp1\.config\yasb
+2026-12-04 21:04:05,729 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-04 21:04:05,807 [INFO] [Dummy-10] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-04 21:04:05,816 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-04 21:04:05,816 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-04 21:04:06,078 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 21:04:06.078409
+Windows fatal exception: code 0x8001010d
+
+Thread 0x00004fd4 [Thread-8] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 379 in dispatch_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 213 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00002f8c [Thread-9] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 326 in read_directory_changes
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 380 in read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 67 in _read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 70 in queue_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 158 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00004fa8 [WindowsNotificationEventListener] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\windows_events.py", line 778 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\windows_events.py", line 446 in select
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 2026 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 678 in run_forever
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 707 in run_until_complete
+  File "D:\a\yasb\yasb\src\core\widgets\services\notifications\windows_notification.py", line 109 in run
+
+Thread 0x00006094 [HotkeyListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\hotkeys.py", line 243 in run
+
+Thread 0x0000270c [yasb-audio-visualizer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 701 in WaitForMultipleObjects
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 607 in _capture_loop
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 561 in _capture_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00002f98 [BrightnessPolicy] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 306 in _policy_message_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000055e0 [SystrayHook] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 471 in WaitForSingleObject
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 335 in _wait_for_io
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 316 in _read_message
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 270 in _run_pipe_session
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 200 in run
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\systray.py", line 75 in run
+
+Thread 0x000038b0 [CpuWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\cpu\cpu_api.py", line 343 in run
+
+Thread 0x00002534 [MemoryWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\memory\memory_api.py", line 247 in run
+
+Thread 0x00001d28 [QueryWorker] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\workers.py", line 65 in _process_queue
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\workers.py", line 58 in run
+
+Thread 0x00004d3c [IconService] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\src\core\utils\icons\service.py", line 175 in _run_icon_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00005d00 [_EventWorker] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 147 in _poll
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 72 in select
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 199 in run
+
+Thread 0x00002e1c [LogPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 100 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000037b0 [CLIPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 197 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Current thread 0x00005c54 (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 404 in run_forever
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 428 in run_until_complete
+  File "main.py", line 34 in main
+  File "main.py", line 137 in <module>
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\freeze_core\initscripts\console.py", line 43 in run
+  File "src/freeze_core/initscripts/__startup__.py", line 147 in run
+2026-12-04 21:04:17,791 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-04 21:04:22,495 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-04 21:14:05,590 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 21:14:05.590065
+2026-12-04 21:24:05,306 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 21:24:05.306553
+2026-12-04 21:34:05,439 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 21:34:05.439804
+2026-12-04 21:44:05,714 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 21:44:05.714635
+2026-12-04 21:54:05,207 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 21:54:05.207533
+2026-12-04 21:59:05,431 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-04 21:59:05,531 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-04 21:59:05,538 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-04 21:59:07,354 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-04 21:59:07,357 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-04 21:59:07,358 [INFO] [Dummy-10] [root/windows_notification.py:122]: Notification service stopped
+2026-12-04 21:59:07,373 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-04 21:59:07,391 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-04 21:59:07,406 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:151]: BluetoothManager stopped...
+2026-12-04 21:59:07,792 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-04 21:59:07,793 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-04 21:59:07,793 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-04 21:59:09,551 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-04 21:59:09,811 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:137]: BluetoothManager started...
+2026-12-04 21:59:10,030 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-04 21:59:10,058 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-04 21:59:10,203 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-04 21:59:10,236 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 7568)
+2026-12-04 21:59:10,928 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-04 21:59:11,009 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-04 21:59:11,009 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-04 21:59:11,012 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\appp1\.config\yasb
+2026-12-04 21:59:11,012 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-04 21:59:11,040 [INFO] [Dummy-10] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-04 21:59:11,041 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-04 21:59:11,118 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-04 21:59:11,466 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 21:59:11.466849
+2026-12-04 21:59:14,099 [INFO] [CLIPipeServer] [cli_server/server.py:219]: CLI server received command: reload
+2026-12-04 21:59:14,099 [INFO] [CLIPipeServer] [root/controller.py:22]: Reloading Application from CLI...
+2026-12-04 21:59:14,200 [INFO] [CLIPipeServer] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-04 21:59:14,706 [INFO] [Thread-13 (_restart_pipe_server)] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-04 21:59:14,707 [INFO] [Thread-14 (_run_server)] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-04 21:59:14,707 [INFO] [Thread-13 (_restart_pipe_server)] [cli_server/server.py:68]: Log pipe server started
+2026-12-04 21:59:14,796 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-04 21:59:14,801 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-04 21:59:14,802 [INFO] [Dummy-10] [root/windows_notification.py:122]: Notification service stopped
+2026-12-04 21:59:14,814 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-04 21:59:14,830 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-04 21:59:14,865 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:151]: BluetoothManager stopped...
+2026-12-04 21:59:15,281 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-04 21:59:15,282 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-04 21:59:15,282 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-04 21:59:16,318 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-04 21:59:16,431 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:137]: BluetoothManager started...
+2026-12-04 21:59:16,501 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-04 21:59:16,510 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-04 21:59:16,545 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 7568)
+2026-12-04 21:59:16,558 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-04 21:59:17,207 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-04 21:59:17,216 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-04 21:59:17,217 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-04 21:59:17,221 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\appp1\.config\yasb
+2026-12-04 21:59:17,221 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-04 21:59:17,251 [INFO] [Dummy-10] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-04 21:59:17,263 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-04 21:59:17,264 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-04 21:59:17,484 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 21:59:17.484637
+Windows fatal exception: code 0x8001010d
+
+Thread 0x000022f4 [Thread-8] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 379 in dispatch_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 213 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00003a4c [Thread-9] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 326 in read_directory_changes
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 380 in read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 67 in _read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 70 in queue_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 158 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x0000249c [WindowsNotificationEventListener] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\windows_events.py", line 778 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\windows_events.py", line 446 in select
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 2026 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 678 in run_forever
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 707 in run_until_complete
+  File "D:\a\yasb\yasb\src\core\widgets\services\notifications\windows_notification.py", line 109 in run
+
+Thread 0x000042a4 [HotkeyListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\hotkeys.py", line 243 in run
+
+Thread 0x00003df4 [yasb-audio-visualizer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 701 in WaitForMultipleObjects
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 607 in _capture_loop
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 561 in _capture_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000046ac [BrightnessPolicy] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 306 in _policy_message_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00004634 [SystrayHook] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 471 in WaitForSingleObject
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 335 in _wait_for_io
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 316 in _read_message
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 270 in _run_pipe_session
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 200 in run
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\systray.py", line 75 in run
+
+Thread 0x000036b0 [CpuWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\cpu\cpu_api.py", line 343 in run
+
+Thread 0x000055b4 [MemoryWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\memory\memory_api.py", line 247 in run
+
+Thread 0x0000082c [QueryWorker] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\workers.py", line 65 in _process_queue
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\workers.py", line 58 in run
+
+Thread 0x00003e90 [IconService] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\src\core\utils\icons\service.py", line 175 in _run_icon_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00005b24 [_EventWorker] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 147 in _poll
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 72 in select
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 199 in run
+
+Thread 0x000024c8 [LogPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 100 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000044f0 [CLIPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 197 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Current thread 0x0000392c (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 404 in run_forever
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 428 in run_until_complete
+  File "main.py", line 34 in main
+  File "main.py", line 137 in <module>
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\freeze_core\initscripts\console.py", line 43 in run
+  File "src/freeze_core/initscripts/__startup__.py", line 147 in run
+2026-12-04 21:59:43,837 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-04 21:59:47,342 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-04 22:00:28,832 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-04 22:00:28,933 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-04 22:00:28,941 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-04 22:00:30,756 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-04 22:00:30,761 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-04 22:00:30,761 [INFO] [Dummy-10] [root/windows_notification.py:122]: Notification service stopped
+2026-12-04 22:00:30,775 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-04 22:00:30,787 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-04 22:00:30,821 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:151]: BluetoothManager stopped...
+2026-12-04 22:00:31,189 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-04 22:00:31,189 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-04 22:00:31,190 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-04 22:00:31,897 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-04 22:00:32,062 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:137]: BluetoothManager started...
+2026-12-04 22:00:32,314 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-04 22:00:32,346 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-04 22:00:32,492 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 7568)
+2026-12-04 22:00:32,492 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-04 22:00:33,417 [INFO] [CLIPipeServer] [cli_server/server.py:219]: CLI server received command: reload
+2026-12-04 22:00:33,463 [INFO] [CLIPipeServer] [root/controller.py:22]: Reloading Application from CLI...
+2026-12-04 22:00:33,564 [INFO] [CLIPipeServer] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-04 22:00:33,587 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-04 22:00:33,611 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-04 22:00:33,612 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-04 22:00:33,616 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\appp1\.config\yasb
+2026-12-04 22:00:33,616 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-04 22:00:33,650 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-04 22:00:33,652 [INFO] [Dummy-11] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-04 22:00:33,697 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+Windows fatal exception: code 0x8001010e
+
+Thread 0x00000afc [DescriptionResolverWorker] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\providers\apps.py", line 202 in run
+
+Thread 0x0000474c [Thread-9] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 379 in dispatch_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 213 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000031e8 [Thread-10] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 326 in read_directory_changes
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 380 in read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 67 in _read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 70 in queue_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 158 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000060f4 [WindowsNotificationEventListener] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\windows_events.py", line 778 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\windows_events.py", line 446 in select
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 2026 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 678 in run_forever
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 707 in run_until_complete
+  File "D:\a\yasb\yasb\src\core\widgets\services\notifications\windows_notification.py", line 109 in run
+
+Thread 0x000009a4 [HotkeyListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\hotkeys.py", line 243 in run
+
+Thread 0x0000459c [yasb-audio-visualizer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 701 in WaitForMultipleObjects
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 607 in _capture_loop
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 561 in _capture_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00004888 [Thread-7 (_restart_pipe_server)] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 242 in _restart_pipe_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00001c80 [BrightnessPolicy] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 306 in _policy_message_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00004e5c [SystrayHook] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 471 in WaitForSingleObject
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 335 in _wait_for_io
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 316 in _read_message
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 270 in _run_pipe_session
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 200 in run
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\systray.py", line 75 in run
+
+Thread 0x00001fd0 [CpuWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\cpu\cpu_api.py", line 343 in run
+
+Thread 0x00001260 [MemoryWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\memory\memory_api.py", line 247 in run
+
+Thread 0x000034d4 [QueryWorker] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\workers.py", line 65 in _process_queue
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\workers.py", line 58 in run
+
+Thread 0x00002c40 [IconService] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\shell32.py", line 314 in read_shortcut
+  File "D:\a\yasb\yasb\src\core\utils\icons\sources.py", line 160 in _shortcut_icon_location
+  File "D:\a\yasb\yasb\src\core\utils\icons\sources.py", line 151 in _icon_location
+  File "D:\a\yasb\yasb\src\core\utils\icons\sources.py", line 135 in _file_icon
+  File "D:\a\yasb\yasb\src\core\utils\icons\sources.py", line 76 in load_icon
+  File "D:\a\yasb\yasb\src\core\utils\icons\service.py", line 236 in _load
+  File "D:\a\yasb\yasb\src\core\utils\icons\service.py", line 180 in _run_icon_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00003ee0 [_EventWorker] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 147 in _poll
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 72 in select
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 199 in run
+
+Thread 0x00005338 [LogPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 100 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Current thread 0x00005d98 (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\events.py", line 94 in _run
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 307 in timerEvent
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 404 in run_forever
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 428 in run_until_complete
+  File "main.py", line 34 in main
+  File "main.py", line 137 in <module>
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\freeze_core\initscripts\console.py", line 43 in run
+  File "src/freeze_core/initscripts/__startup__.py", line 147 in run
+Windows fatal exception: code 0x8001010e
+
+Thread 0x00000afc [DescriptionResolverWorker] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\providers\apps.py", line 202 in run
+
+Thread 0x0000474c [Thread-9] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 379 in dispatch_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 213 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000031e8 [Thread-10] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 326 in read_directory_changes
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 380 in read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 67 in _read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 70 in queue_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 158 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000060f4 [WindowsNotificationEventListener] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\windows_events.py", line 778 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\windows_events.py", line 446 in select
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 2026 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 678 in run_forever
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 707 in run_until_complete
+  File "D:\a\yasb\yasb\src\core\widgets\services\notifications\windows_notification.py", line 109 in run
+
+Thread 0x000009a4 [HotkeyListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\hotkeys.py", line 243 in run
+
+Thread 0x0000459c [yasb-audio-visualizer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 701 in WaitForMultipleObjects
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 607 in _capture_loop
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 561 in _capture_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00004888 [Thread-7 (_restart_pipe_server)] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 242 in _restart_pipe_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00001c80 [BrightnessPolicy] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 306 in _policy_message_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00004e5c [SystrayHook] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 471 in WaitForSingleObject
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 335 in _wait_for_io
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 316 in _read_message
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 270 in _run_pipe_session
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 200 in run
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\systray.py", line 75 in run
+
+Thread 0x00001fd0 [CpuWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\cpu\cpu_api.py", line 343 in run
+
+Thread 0x00001260 [MemoryWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\memory\memory_api.py", line 247 in run
+
+Thread 0x000034d4 [QueryWorker] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\workers.py", line 65 in _process_queue
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\workers.py", line 58 in run
+
+Thread 0x00002c40 [IconService] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\shell32.py", line 314 in read_shortcut
+  File "D:\a\yasb\yasb\src\core\utils\icons\sources.py", line 160 in _shortcut_icon_location
+  File "D:\a\yasb\yasb\src\core\utils\icons\sources.py", line 151 in _icon_location
+  File "D:\a\yasb\yasb\src\core\utils\icons\sources.py", line 135 in _file_icon
+  File "D:\a\yasb\yasb\src\core\utils\icons\sources.py", line 76 in load_icon
+  File "D:\a\yasb\yasb\src\core\utils\icons\service.py", line 236 in _load
+  File "D:\a\yasb\yasb\src\core\utils\icons\service.py", line 180 in _run_icon_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00003ee0 [_EventWorker] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 147 in _poll
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 72 in select
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 199 in run
+
+Thread 0x00005338 [LogPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 100 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Current thread 0x00005d98 (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\events.py", line 94 in _run
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 307 in timerEvent
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 404 in run_forever
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 428 in run_until_complete
+  File "main.py", line 34 in main
+  File "main.py", line 137 in <module>
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\freeze_core\initscripts\console.py", line 43 in run
+  File "src/freeze_core/initscripts/__startup__.py", line 147 in run
+2026-12-04 22:00:34,063 [INFO] [Thread-7 (_restart_pipe_server)] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-04 22:00:34,064 [INFO] [Thread-12 (_run_server)] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-04 22:00:34,064 [INFO] [Thread-7 (_restart_pipe_server)] [cli_server/server.py:68]: Log pipe server started
+2026-12-04 22:00:34,298 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-04 22:00:34,303 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-04 22:00:34,304 [INFO] [Dummy-11] [root/windows_notification.py:122]: Notification service stopped
+2026-12-04 22:00:34,313 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-04 22:00:34,457 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-04 22:00:34,494 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:151]: BluetoothManager stopped...
+2026-12-04 22:00:34,628 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-04 22:00:34,628 [INFO] [MainThread] [root/single_instance.py:36]: Waiting for previous YASB instance to exit...
+2026-12-04 22:00:34,878 [INFO] [MainThread] [root/single_instance.py:41]: Previous instance exited, continuing startup.
+2026-12-04 22:00:34,879 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-04 22:00:34,880 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-04 22:00:35,530 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-04 22:00:35,616 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:137]: BluetoothManager started...
+2026-12-04 22:00:35,682 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-04 22:00:35,691 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-04 22:00:35,726 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 7568)
+2026-12-04 22:00:35,734 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-04 22:00:36,369 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-04 22:00:36,376 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-04 22:00:36,376 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-04 22:00:36,379 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\appp1\.config\yasb
+2026-12-04 22:00:36,380 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-04 22:00:36,411 [INFO] [Dummy-10] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-04 22:00:36,422 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-04 22:00:36,477 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+Windows fatal exception: code 0x8001010d
+
+Thread 0x000052ac [DescriptionResolverWorker] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\providers\apps.py", line 202 in run
+
+Thread 0x000021c8 [Thread-7] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 379 in dispatch_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 213 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00005e30 [Thread-8] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 326 in read_directory_changes
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 380 in read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 67 in _read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 70 in queue_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 158 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00000eec [WindowsNotificationEventListener] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\windows_events.py", line 778 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\windows_events.py", line 446 in select
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 2026 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 678 in run_forever
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 707 in run_until_complete
+  File "D:\a\yasb\yasb\src\core\widgets\services\notifications\windows_notification.py", line 109 in run
+
+Thread 0x000052e8 [HotkeyListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\hotkeys.py", line 243 in run
+
+Thread 0x000041fc [yasb-audio-visualizer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 701 in WaitForMultipleObjects
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 607 in _capture_loop
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 561 in _capture_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00006190 [BrightnessPolicy] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 306 in _policy_message_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00003dec [SystrayHook] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 471 in WaitForSingleObject
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 335 in _wait_for_io
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 316 in _read_message
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 270 in _run_pipe_session
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 200 in run
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\systray.py", line 75 in run
+
+Thread 0x000022d8 [CpuWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\cpu\cpu_api.py", line 343 in run
+
+Thread 0x0000403c [MemoryWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\memory\memory_api.py", line 247 in run
+
+Thread 0x00003b2c [QueryWorker] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\workers.py", line 65 in _process_queue
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\workers.py", line 58 in run
+
+Thread 0x000062b4 [IconService] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\shell32.py", line 273 in SHCreateItemFromParsingName
+  File "D:\a\yasb\yasb\src\core\utils\icons\extract.py", line 135 in get_shell_icon
+  File "D:\a\yasb\yasb\src\core\utils\icons\sources.py", line 108 in _store_app_icon
+  File "D:\a\yasb\yasb\src\core\utils\icons\sources.py", line 74 in load_icon
+  File "D:\a\yasb\yasb\src\core\utils\icons\service.py", line 236 in _load
+  File "D:\a\yasb\yasb\src\core\utils\icons\service.py", line 180 in _run_icon_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00000b0c [_EventWorker] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 147 in _poll
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 72 in select
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 199 in run
+
+Thread 0x000040c4 [LogPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 100 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00004574 [CLIPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 197 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Current thread 0x00001884 (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 404 in run_forever
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 428 in run_until_complete
+  File "main.py", line 34 in main
+  File "main.py", line 137 in <module>
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\freeze_core\initscripts\console.py", line 43 in run
+  File "src/freeze_core/initscripts/__startup__.py", line 147 in run
+2026-12-04 22:00:36,747 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 22:00:36.747690
+2026-12-04 22:00:46,564 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-04 22:00:49,829 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-04 22:10:36,104 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 22:10:36.104155
+2026-12-04 22:20:35,899 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 22:20:35.899387
+2026-12-04 22:30:36,684 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 22:30:36.684659
+2026-12-04 22:40:35,946 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 22:40:35.946649
+2026-12-04 22:50:35,828 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 22:50:35.828374
+2026-12-04 23:00:35,919 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-04 23:00:35.918960
+2026-12-04 23:08:30,968 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-04 23:08:30,974 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-04 23:08:30,974 [INFO] [Dummy-10] [root/windows_notification.py:122]: Notification service stopped
+2026-12-04 23:08:30,979 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-04 23:08:30,986 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-05 05:20:48,806 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-05 05:20:48,807 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-05 05:20:48,807 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-05 05:20:49,541 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-05 05:20:49,642 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:137]: BluetoothManager started...
+2026-12-05 05:20:49,707 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-05 05:20:49,716 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-05 05:20:49,726 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8104)
+2026-12-05 05:20:49,758 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-05 05:20:50,391 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-05 05:20:50,395 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-05 05:20:50,395 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-05 05:20:50,398 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\appp1\.config\yasb
+2026-12-05 05:20:50,398 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-05 05:20:50,435 [INFO] [Dummy-10] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-05 05:20:50,436 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-05 05:20:50,566 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-05 05:20:50,766 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 05:20:50.766060
+2026-12-05 05:25:42,195 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-05 05:25:42,201 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-05 05:25:42,201 [INFO] [Dummy-10] [root/windows_notification.py:122]: Notification service stopped
+2026-12-05 05:25:42,215 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-05 05:25:42,384 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-05 05:26:31,155 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-05 05:26:31,156 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-05 05:26:31,156 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-05 05:26:31,918 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-05 05:26:32,018 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:137]: BluetoothManager started...
+2026-12-05 05:26:32,084 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-05 05:26:32,094 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-05 05:26:32,099 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 9380)
+2026-12-05 05:26:32,134 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-05 05:26:32,769 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-05 05:26:32,772 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-05 05:26:32,773 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-05 05:26:32,775 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\appp1\.config\yasb
+2026-12-05 05:26:32,775 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-05 05:26:32,813 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-05 05:26:32,813 [INFO] [Dummy-10] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-05 05:26:32,992 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-05 05:26:33,062 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 05:26:33.062734
+2026-12-05 05:31:50,057 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-05 05:34:11,696 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-05 05:36:32,255 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 05:36:32.255496
+2026-12-05 05:46:32,261 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 05:46:32.261118
+2026-12-05 05:56:32,237 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 05:56:32.237812
+2026-12-05 05:58:40,608 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-05 05:58:40,611 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-05 05:58:40,612 [INFO] [Dummy-10] [root/windows_notification.py:122]: Notification service stopped
+2026-12-05 05:58:40,619 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-05 05:58:40,823 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-05 08:15:49,532 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-05 08:15:49,533 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-05 08:15:49,534 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-05 08:15:50,291 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-05 08:15:50,403 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:137]: BluetoothManager started...
+2026-12-05 08:15:50,466 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-05 08:15:50,477 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-05 08:15:50,486 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 7716)
+2026-12-05 08:15:50,512 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-05 08:15:51,175 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-05 08:15:51,179 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-05 08:15:51,179 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-05 08:15:51,182 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\appp1\.config\yasb
+2026-12-05 08:15:51,182 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-05 08:15:51,199 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-05 08:15:51,203 [INFO] [Dummy-10] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-05 08:15:51,224 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-05 08:15:51,270 [WARNING] [UpdateChecker] [root/update_service.py:314]: Network error checking for updates: [Errno 11001] getaddrinfo failed
+2026-12-05 08:15:51,271 [WARNING] [UpdateChecker] [root/update_service.py:444]: Background update check failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-12-05 08:15:51,278 [ERROR] [MainThread] [root/api.py:84]: No internet connection or host not found. Unable to fetch weather.
+2026-12-05 08:15:51,279 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-05 08:16:01,272 [ERROR] [MainThread] [root/api.py:84]: No internet connection or host not found. Unable to fetch weather.
+2026-12-05 08:16:01,272 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-05 08:16:11,279 [ERROR] [MainThread] [root/api.py:84]: No internet connection or host not found. Unable to fetch weather.
+2026-12-05 08:16:11,280 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-05 08:16:21,303 [ERROR] [MainThread] [root/api.py:84]: No internet connection or host not found. Unable to fetch weather.
+2026-12-05 08:16:21,303 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-05 08:16:31,306 [ERROR] [MainThread] [root/api.py:84]: No internet connection or host not found. Unable to fetch weather.
+2026-12-05 08:16:31,306 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-05 08:16:41,306 [ERROR] [MainThread] [root/api.py:84]: No internet connection or host not found. Unable to fetch weather.
+2026-12-05 08:16:41,306 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-05 08:16:51,304 [ERROR] [MainThread] [root/api.py:84]: No internet connection or host not found. Unable to fetch weather.
+2026-12-05 08:16:51,304 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-05 08:17:01,313 [ERROR] [MainThread] [root/api.py:84]: No internet connection or host not found. Unable to fetch weather.
+2026-12-05 08:17:01,314 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-05 08:17:11,313 [ERROR] [MainThread] [root/api.py:84]: No internet connection or host not found. Unable to fetch weather.
+2026-12-05 08:17:11,313 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-05 08:17:21,322 [ERROR] [MainThread] [root/api.py:84]: No internet connection or host not found. Unable to fetch weather.
+2026-12-05 08:17:21,322 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-05 08:17:31,331 [ERROR] [MainThread] [root/api.py:84]: No internet connection or host not found. Unable to fetch weather.
+2026-12-05 08:17:31,331 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-05 08:17:41,348 [ERROR] [MainThread] [root/api.py:84]: No internet connection or host not found. Unable to fetch weather.
+2026-12-05 08:17:41,349 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-05 08:17:51,353 [ERROR] [MainThread] [root/api.py:84]: No internet connection or host not found. Unable to fetch weather.
+2026-12-05 08:17:51,353 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-05 08:18:01,345 [ERROR] [MainThread] [root/api.py:84]: No internet connection or host not found. Unable to fetch weather.
+2026-12-05 08:18:01,345 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-05 08:18:11,352 [ERROR] [MainThread] [root/api.py:84]: No internet connection or host not found. Unable to fetch weather.
+2026-12-05 08:18:11,353 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-05 08:18:21,348 [ERROR] [MainThread] [root/api.py:84]: No internet connection or host not found. Unable to fetch weather.
+2026-12-05 08:18:21,348 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-05 08:18:31,346 [ERROR] [MainThread] [root/api.py:84]: No internet connection or host not found. Unable to fetch weather.
+2026-12-05 08:18:31,346 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-05 08:18:41,578 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 08:18:41.578231
+2026-12-05 08:25:50,571 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 08:25:50.571670
+2026-12-05 08:35:50,623 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 08:35:50.623600
+2026-12-05 08:45:50,554 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 08:45:50.554167
+2026-12-05 08:55:50,562 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 08:55:50.562040
+2026-12-05 09:05:50,603 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 09:05:50.603013
+2026-12-05 09:15:50,568 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 09:15:50.568507
+2026-12-05 09:25:50,645 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 09:25:50.645206
+2026-12-05 09:35:50,580 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 09:35:50.580564
+2026-12-05 09:45:50,569 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 09:45:50.569676
+2026-12-05 09:55:50,617 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 09:55:50.617677
+2026-12-05 10:05:50,603 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 10:05:50.603902
+2026-12-05 10:15:50,649 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 10:15:50.649106
+2026-12-05 10:25:50,651 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 10:25:50.651494
+2026-12-05 10:35:50,600 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 10:35:50.600647
+2026-12-05 10:45:50,588 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 10:45:50.588723
+2026-12-05 10:55:50,637 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 10:55:50.637004
+2026-12-05 11:05:50,689 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 11:05:50.688972
+2026-12-05 11:09:20,145 [INFO] [MainThread] [root/controller.py:44]: Exiting Application...
+2026-12-05 11:09:20,264 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-05 11:09:22,078 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-05 11:09:22,080 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-05 11:09:22,081 [INFO] [Dummy-10] [root/windows_notification.py:122]: Notification service stopped
+2026-12-05 11:09:22,086 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-05 11:09:22,111 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-05 11:09:22,147 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:151]: BluetoothManager stopped...
+2026-12-05 14:30:09,476 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-05 14:30:09,477 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-05 14:30:09,477 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-05 14:30:10,197 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-05 14:30:10,313 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:137]: BluetoothManager started...
+2026-12-05 14:30:10,380 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-05 14:30:10,389 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-05 14:30:10,397 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 2876)
+2026-12-05 14:30:10,423 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-05 14:30:11,061 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-05 14:30:11,067 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-05 14:30:11,067 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-05 14:30:11,076 [INFO] [Dummy-8] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-05 14:30:11,088 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\appp1\.config\yasb
+2026-12-05 14:30:11,089 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-05 14:30:11,101 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-05 14:30:11,106 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-05 14:30:11,472 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 14:30:11.472458
+2026-12-05 14:40:10,642 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 14:40:10.642258
+2026-12-05 14:50:10,525 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 14:50:10.525227
+2026-12-05 15:00:10,905 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 15:00:10.905514
+2026-12-05 15:10:10,605 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 15:10:10.604927
+2026-12-05 15:20:10,593 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 15:20:10.593420
+2026-12-05 15:39:20,857 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 15:39:20.857764
+2026-12-05 15:39:26,795 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-05 15:40:06,157 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-05 15:40:53,957 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-05 15:49:18,922 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 15:49:18.921940
+2026-12-05 15:59:19,516 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 15:59:19.516424
+2026-12-05 16:09:18,743 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 16:09:18.742972
+2026-12-05 16:19:19,300 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 16:19:19.299941
+2026-12-05 16:29:18,718 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 16:29:18.718818
+2026-12-05 16:39:18,858 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 16:39:18.858857
+2026-12-05 16:49:18,850 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 16:49:18.850102
+2026-12-05 16:59:18,912 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 16:59:18.911957
+2026-12-05 17:09:19,327 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 17:09:19.327770
+2026-12-05 17:19:18,863 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 17:19:18.863672
+2026-12-05 17:29:18,766 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 17:29:18.766821
+2026-12-05 17:39:18,960 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 17:39:18.959987
+2026-12-05 17:49:19,771 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 17:49:19.771020
+2026-12-05 17:59:18,786 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 17:59:18.786298
+2026-12-05 18:09:18,869 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 18:09:18.869792
+2026-12-05 18:19:19,058 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 18:19:19.058385
+2026-12-05 18:29:19,469 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 18:29:19.469619
+2026-12-05 18:39:18,914 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 18:39:18.914853
+2026-12-05 18:49:18,784 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 18:49:18.783964
+2026-12-05 18:54:52,090 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-05 18:59:18,855 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 18:59:18.855871
+2026-12-05 19:01:56,003 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-05 19:09:19,085 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 19:09:19.085644
+2026-12-05 19:19:18,866 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 19:19:18.866703
+2026-12-05 19:29:19,638 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 19:29:19.638235
+2026-12-05 19:39:18,799 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 19:39:18.799094
+2026-12-05 19:49:19,094 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 19:49:19.094621
+2026-12-05 19:59:18,978 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 19:59:18.977983
+2026-12-05 20:09:18,807 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 20:09:18.807293
+2026-12-05 20:19:19,044 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 20:19:19.044422
+2026-12-05 20:29:19,232 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 20:29:19.231971
+2026-12-05 20:39:19,224 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 20:39:19.224621
+2026-12-05 20:49:18,838 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 20:49:18.838757
+2026-12-05 20:59:19,016 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 20:59:19.016848
+2026-12-05 21:09:19,228 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 21:09:19.228102
+2026-12-05 21:19:19,333 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 21:19:19.333221
+2026-12-05 21:22:24,666 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-05 21:22:24,666 [ERROR] [MainThread] [root/single_instance.py:29]: Another instance of the YASB is already running.
+2026-12-05 21:29:18,873 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 21:29:18.872928
+2026-12-05 21:39:19,132 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 21:39:19.132510
+2026-12-05 21:40:05,759 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-05 21:40:05,863 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-05 21:40:05,878 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-05 21:40:07,711 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-05 21:40:07,716 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-05 21:40:07,717 [INFO] [Dummy-8] [root/windows_notification.py:122]: Notification service stopped
+2026-12-05 21:40:07,723 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-05 21:40:07,939 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-05 21:40:07,970 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:151]: BluetoothManager stopped...
+2026-12-05 21:40:08,611 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-05 21:40:08,611 [INFO] [MainThread] [root/single_instance.py:36]: Waiting for previous YASB instance to exit...
+2026-12-05 21:40:18,632 [ERROR] [MainThread] [root/single_instance.py:29]: Timeout waiting for previous instance. Aborting start.
+2026-12-05 21:41:26,275 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-05 21:41:26,276 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-05 21:41:26,276 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-05 21:41:27,069 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-05 21:41:27,173 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:137]: BluetoothManager started...
+2026-12-05 21:41:27,231 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-05 21:41:27,239 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-05 21:41:27,266 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 2876)
+2026-12-05 21:41:27,286 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-05 21:41:29,253 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-05 21:41:29,262 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-05 21:41:29,262 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-05 21:41:29,265 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\appp1\.config\yasb
+2026-12-05 21:41:29,266 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-05 21:41:29,292 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-05 21:41:29,293 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-05 21:41:29,297 [INFO] [Dummy-9] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-05 21:41:29,865 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 21:41:29.865626
+2026-12-05 21:51:27,487 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 21:51:27.487807
+2026-12-05 22:01:27,420 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 22:01:27.420310
+2026-12-05 22:11:27,398 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 22:11:27.398485
+2026-12-05 22:21:28,560 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 22:21:28.560769
+2026-12-05 22:31:29,431 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 22:31:29.431664
+2026-12-05 22:41:30,622 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 22:41:30.622581
+2026-12-05 22:51:28,247 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 22:51:28.247024
+2026-12-05 23:01:27,564 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 23:01:27.564196
+2026-12-05 23:11:29,573 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 23:11:29.573464
+2026-12-05 23:21:27,574 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 23:21:27.574731
+2026-12-05 23:31:27,575 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 23:31:27.575632
+2026-12-05 23:41:28,158 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 23:41:28.158630
+2026-12-05 23:51:29,670 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-05 23:51:29.670199
+2026-12-06 10:31:33,838 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-06 10:31:36,386 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 10:31:36.386062
+2026-12-06 10:32:05,943 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-06 10:41:31,742 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 10:41:31.742628
+2026-12-06 10:51:31,809 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 10:51:31.808977
+2026-12-06 11:01:32,035 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 11:01:32.035602
+2026-12-06 11:11:31,748 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 11:11:31.748450
+2026-12-06 11:21:31,722 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 11:21:31.722811
+2026-12-06 11:31:31,757 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 11:31:31.757320
+2026-12-06 11:41:31,765 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 11:41:31.765837
+2026-12-06 11:51:31,756 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 11:51:31.756670
+2026-12-06 12:01:31,800 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 12:01:31.800260
+2026-12-06 12:11:32,286 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 12:11:32.286263
+2026-12-06 12:21:31,746 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 12:21:31.746581
+2026-12-06 12:31:31,765 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 12:31:31.765654
+2026-12-06 12:41:31,752 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 12:41:31.752155
+2026-12-06 12:51:31,839 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 12:51:31.839846
+2026-12-06 13:01:31,887 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 13:01:31.887483
+2026-12-06 13:09:26,711 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-06 13:09:42,116 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-06 13:09:55,345 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-06 13:11:31,769 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 13:11:31.769114
+2026-12-06 14:10:17,039 [WARNING] [MainThread] [root/api.py:80]: Weather API returned error None. Will retry on next interval.
+2026-12-06 14:10:17,040 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-06 14:10:27,443 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 14:10:27.443405
+2026-12-06 14:11:15,115 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-06 14:11:39,451 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-06 14:20:13,738 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 14:20:13.738778
+2026-12-06 14:30:14,275 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 14:30:14.274928
+2026-12-06 14:40:14,212 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 14:40:14.211909
+2026-12-06 14:50:14,225 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 14:50:14.225259
+2026-12-06 15:00:13,821 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 15:00:13.820963
+2026-12-06 15:10:13,817 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 15:10:13.817039
+2026-12-06 15:20:13,850 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 15:20:13.850593
+2026-12-06 15:31:39,885 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 15:31:39.885591
+2026-12-06 15:31:54,802 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-06 15:32:10,772 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-06 15:41:36,799 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 15:41:36.799399
+2026-12-06 15:51:36,871 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 15:51:36.871497
+2026-12-06 16:01:36,728 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 16:01:36.728359
+2026-12-06 16:09:20,712 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-06 16:11:36,840 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 16:11:36.840323
+2026-12-06 16:21:36,808 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 16:21:36.807941
+2026-12-06 16:31:19,043 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-06 16:31:36,815 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 16:31:36.815239
+2026-12-06 16:41:36,860 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 16:41:36.859892
+2026-12-06 16:51:36,868 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 16:51:36.868023
+2026-12-06 17:01:36,833 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 17:01:36.832966
+2026-12-06 17:11:36,999 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 17:11:36.999900
+2026-12-06 17:21:37,927 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 17:21:37.927513
+2026-12-06 17:31:37,181 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 17:31:37.181362
+2026-12-06 17:41:37,188 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 17:41:37.188238
+2026-12-06 17:51:36,790 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 17:51:36.789947
+2026-12-06 18:01:36,877 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 18:01:36.877307
+2026-12-06 18:11:38,698 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 18:11:38.698509
+2026-12-06 18:32:19,536 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 18:32:19.536105
+2026-12-06 18:34:44,840 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-06 18:42:15,967 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 18:42:15.967075
+2026-12-06 18:52:15,919 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 18:52:15.919203
+2026-12-06 18:59:56,407 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-06 19:02:15,861 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 19:02:15.861710
+2026-12-06 19:12:15,997 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 19:12:15.997119
+2026-12-06 19:22:15,788 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 19:22:15.788683
+2026-12-06 19:32:16,351 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 19:32:16.351168
+2026-12-06 19:42:16,391 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2026-12-06 19:42:16.391269
+2026-12-06 19:50:47,614 [INFO] [MainThread] [root/controller.py:44]: Exiting Application from tray...
+2026-12-06 19:50:47,722 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-06 19:50:49,562 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-06 19:50:49,568 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-06 19:50:49,570 [INFO] [Dummy-9] [root/windows_notification.py:122]: Notification service stopped
+2026-12-06 19:50:49,579 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-06 19:50:49,829 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-06 19:50:49,857 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:151]: BluetoothManager stopped...

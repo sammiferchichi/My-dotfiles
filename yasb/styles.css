@@ -266,9 +266,29 @@
 	font-size: var(--fs-icon);
 }
 
+.volume-widget {
+	padding: 0px 6px 0px 6px;
+}
+
 .volume-widget .icon {
-	color: var(--blue);
+	font-family: var(--font-icons);
+	font-size: var(--fs-icon);
+	color: var(--sky);
 	margin: 1px 2px 0 0;
+}
+
+.volume-widget .icon:hover {
+	color: var(--sapphire);
+}
+
+.volume-widget .label {
+	font-family: var(--font-mono);
+	font-size: var(--fs-global);
+	color: var(--subtext1);
+}
+
+.volume-widget .label:hover {
+	color: var(--text);
 }
 
 .start-menu .icon {
